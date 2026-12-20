@@ -115,7 +115,7 @@
 ## C++ 
 
 - [Niko1221/Strata](https://github.com/Niko1221/Strata) - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
-- [tonikelope/megabasterd](https://github.com/tonikelope/megabasterd) - Yet another unofficial (and ugly) cross-platform MEGA downloader/uploader/streaming suite.
+- [tonikelope/megabasterd](https://github.com/tonikelope/megabasterd) - Yet another unofficial cross-platform MEGA downloader/uploader/streaming suite.
 - [mapeditor/tiled](https://github.com/mapeditor/tiled) - Flexible level editor
 - [opencardev/openauto](https://github.com/opencardev/openauto) - AndroidAuto headunit emulator
 - [rime/weasel](https://github.com/rime/weasel) - 【小狼毫】Rime for Windows
